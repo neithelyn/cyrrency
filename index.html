@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CurrencyX — конвертер валют</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo"><div class="logo-icon">$</div><span>Currency<span class="accent">X</span></span></div>
+  <p id="subtitle">Актуальные курсы валют мира</p>
+</header>
+
+<main>
+  <section class="card">
+    <div class="converter">
+      <div class="field">
+        <label for="amount">Отдаёте</label>
+        <div class="field-box">
+          <input id="amount" type="number" value="100" min="0" step="any">
+          <select id="from"></select>
+        </div>
+        <div class="currency-name" id="fromName"></div>
+      </div>
+
+      <button class="swap" id="swapBtn" title="Поменять местами">⇄</button>
+
+      <div class="field">
+        <label>Получаете</label>
+        <div class="field-box">
+          <div class="result-box" id="result">—</div>
+          <select id="to"></select>
+        </div>
+        <div class="currency-name" id="toName"></div>
+      </div>
+    </div>
+
+    <button class="convert-btn" id="convertBtn">Конвертировать</button>
+    <p class="rate-line" id="rateLine">Загрузка курсов...</p>
+  </section>
+
+  <h2 class="section-title" id="popularTitle">Популярные валюты</h2>
+  <div class="popular" id="popular"></div>
+
+  <h2 class="section-title">Последние конвертации</h2>
+  <ul class="history" id="history"></ul>
+</main>
+
+<footer id="updated"></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
